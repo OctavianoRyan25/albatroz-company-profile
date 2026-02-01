@@ -65,7 +65,12 @@ export function CTASection() {
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-primary-foreground text-primary font-semibold rounded-lg hover:shadow-2xl hover:shadow-primary-foreground/30 transition-all duration-300 transform hover:scale-105"
             >
-              <span>🛍️</span>
+              <Image
+                src="/icons/shopee-seeklogo.svg"
+                alt="Shopee Logo"
+                width={20}
+                height={20}
+              />
               Shop on Shopee
             </a>
             <a
@@ -74,7 +79,12 @@ export function CTASection() {
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 px-8 py-4 border-2 border-primary-foreground text-primary-foreground font-semibold rounded-lg hover:bg-primary-foreground/10 transition-all duration-300"
             >
-              <span>🏪</span>
+              <Image
+                src="/icons/tokopedia.png"
+                alt="Tokopedia Logo"
+                width={30}
+                height={30}
+              />
               Shop on Tokopedia
             </a>
           </div>
